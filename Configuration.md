@@ -35,6 +35,7 @@
 
 - **punishment**
   - Description: 玩家违规时的惩罚列表(留空为不进行惩罚) / List of punishments for violations (Leave empty for no punishment).
+  - Available punishments: COMMAND, DAMAGE, HOSTILE, EFFECT
   - Example: 
     - `COMMAND|kick %player%` (Kick player when swear)
     - `DAMAGE|2` (Deal 2 point (One heart) damage to player
