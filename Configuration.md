@@ -6,39 +6,42 @@
 
 - **language**
   - Description: 插件语言(zhcn/en) (需要重启服务器) / Plugin language (zhcn/en) (Requires server restart).
-  - Default: zhcn
+  - Default: `zhcn`
 
 - **enableDefaultWords**
   - Description: 是否启用默认词库(6w+) (强烈建议开启) / Whether to enable the default word library (60k+ words) (Strongly recommended).
-  - Default: true
+  - Default: `true`
 
 - **enableOnlineWords**
   - Description: 是否启用在线词库 / Whether to enable the online word library.
-  - Default: false
+  - Default: `false`
 
 - **onlineWordsUrl**
   - Description: 在线词库地址 / Online word library URL.
-  - Default: https://raw.githubusercontent.com/HaHaWTH/ASW-OnlineWordList/main/lists.txt
+  - Default: `https://raw.githubusercontent.com/HaHaWTH/ASW-OnlineWordList/main/lists.txt`
 
 - **onlineWordsEncoding**
   - Description: 在线文本字符编码(UTF-8/GBK) / Online words text encoding (UTF-8/GBK).
-  - Default: UTF-8
+  - Default: `UTF-8`
 
 - **logViolation**
   - Description: 是否记录违规消息(存储在violations.log中) / Whether to log violations (stored in violations.log).
-  - Default: true
+  - Default: `true`
 
 - **noticeOperator**
   - Description: 玩家违规时是否提醒管理员(需权限advancedsensitivewords.notice) / Notify operators when a player violates (Requires permission: advancedsensitivewords.notice).
-  - Default: true
+  - Default: `true`
 
 - **punishment**
   - Description: 玩家违规时的惩罚列表(留空为不进行惩罚) / List of punishments for violations (Leave empty for no punishment).
-  - Example: `COMMAND|kick %player%`
+  - Example: 
+    - `COMMAND|kick %player%` (Kick player when swear)
+    - `DAMAGE|2` (Deal 2 point (One heart) damage to player
+    - `HOSTILE|10` (Make the Mobs nearby target at the player)
 
 - **purgeLogFile**
   - Description: 是否在插件启动时自动清除旧的日志文件 / Whether to automatically clear old log files on plugin startup.
-  - Default: false
+  - Default: `false`
 
 - **replacement**
   - Description: 敏感词替换符号 / Replacement symbol for sensitive words.
@@ -52,11 +55,11 @@
 
 - **enableSignEditCheck**
   - Description: *是否启用告示牌检测 / *Whether to enable sign edit checks.
-  - Default: true
+  - Default: `true`
 
 - **enableAnvilEditCheck**
   - Description: *是否启用铁砧重命名检测 / *Whether to enable anvil rename checks.
-  - Default: true
+  - Default: `true`
 
 ...
 
