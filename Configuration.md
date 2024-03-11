@@ -39,6 +39,7 @@
     - `COMMAND|kick %player%` (Kick player when swear)
     - `DAMAGE|2` (Deal 2 point (One heart) damage to player
     - `HOSTILE|10` (Make the Mobs nearby target at the player)
+    - `EFFECT|WITHER|10|0` (Apply wither effect to the player for 10s, potion level is 1)
 
 - **purgeLogFile**
   - Description: 是否在插件启动时自动清除旧的日志文件 / Whether to automatically clear old log files on plugin startup.
