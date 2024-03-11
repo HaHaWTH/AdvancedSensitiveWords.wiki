@@ -6,6 +6,7 @@
 
 - **language**
   - Description: 插件语言(zhcn/en) (需要重启服务器) / Plugin language (zhcn/en) (Requires server restart).
+  - Available options: zhcn(简体中文), en(English)
   - Default: `zhcn`
 
 - **enableDefaultWords**
@@ -51,6 +52,8 @@
   - Description: 预定义替换(需要先加入blackList)(如包含相同敏感词,长的放前面)(用|来分隔敏感词和替换词) / Predefined replacements (Must be added to the blacklist first) (For identical sensitive words, place the longer one first) (Use '|' to separate sensitive words and their replacements).
   - Example: `失业|灵活就业`
 
+....More
+
 ### Special Settings
 
 - **enableSignEditCheck**
@@ -61,7 +64,15 @@
   - Description: *是否启用铁砧重命名检测 / *Whether to enable anvil rename checks.
   - Default: `true`
 
-...
+- **enableBookEditCheck**
+  - Description: *是否启用书编辑检测 / *Whether to enable book edit checks.
+  - Default: `true`
+
+- **enablePlayerNameCheck**
+  - Description: *是否启用玩家名检测(推荐支持中文名的服务器开启) / *Whether to enable player name checks.
+  - Default: `false`
+
+....More
 
 ## Book Detection Settings
 
