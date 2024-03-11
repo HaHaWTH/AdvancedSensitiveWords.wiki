@@ -11,7 +11,7 @@
 
 - **enableDefaultWords**
   - Description: 是否启用默认词库(6w+) (强烈建议开启) / Whether to enable the default word library (60k+ words) (Strongly recommended).
-  - Default: `true`
+  - Default: `false`
 
 - **enableOnlineWords**
   - Description: 是否启用在线词库 / Whether to enable the online word library.
