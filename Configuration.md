@@ -41,6 +41,7 @@
     - `DAMAGE|2` (Deal 2 point (One heart) damage to player
     - `HOSTILE|10` (Make the Mobs nearby target at the player)
     - `EFFECT|WITHER|10|0` (Apply wither effect to the player for 10s, potion level is 1)
+    - `SHADOW|10` (Shadowban the player for 10 seconds, all messages the player sent during this period will only be visible to himself)
 
 - **purgeLogFile**
   - Description: 是否在插件启动时自动清除旧的日志文件 / Whether to automatically clear old log files on plugin startup.
@@ -52,7 +53,7 @@
 
 - **definedReplacement**
   - Description: 预定义替换(需要先加入blackList)(如包含相同敏感词,长的放前面)(用|来分隔敏感词和替换词) / Predefined replacements (Must be added to the blacklist first) (For identical sensitive words, place the longer one first) (Use '|' to separate sensitive words and their replacements).
-  - Example: `失业|灵活就业`
+  - Example: `fxxk|love`
 
 ....More
 
