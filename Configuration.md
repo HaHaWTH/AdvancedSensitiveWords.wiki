@@ -38,7 +38,7 @@
   - Available punishments: COMMAND, DAMAGE, HOSTILE, EFFECT, SHADOW
   - Example: 
     - `COMMAND|kick %player%` (Kick player when swear)
-    - `COMMAND_PROXY|kick %player% (Execute kick command on the proxy, this will do nothing if you didn't enable Bungeecord/Velocity hooks in the config)
+    - `COMMAND_PROXY|kick %player%` (Execute kick command on the proxy, this will do nothing if you didn't enable Bungeecord/Velocity hooks in the config)
     - `DAMAGE|2` (Deal 2 point (One heart) damage to player
     - `HOSTILE|10` (Make the Mobs nearby target at the player)
     - `EFFECT|WITHER|10|0` (Apply wither effect to the player for 10s, potion level is 1)
